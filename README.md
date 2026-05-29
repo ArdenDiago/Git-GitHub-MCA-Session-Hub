@@ -2,6 +2,9 @@
 
 > A beginner-friendly guide for the **Git & GitHub: Version Control for Your Programming Journey** session.
 > Presented by **Arden Diago (2547112)** & **Hari P (2547120)** — MCA A, Christ University.
+> Creating a demo by **Priya Pratheesh** — MCA A, Christ University.
+
+
 
 ---
 
